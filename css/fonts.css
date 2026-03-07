@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'Fira Code';
+  src: 
+    local('Fira Code'),
+    url(../static/fonts/FiraCode-Regular.woff2) format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: fallback;
+}
+@font-face {
+  font-family: 'Fira Code Bold';
+  src: 
+    local('Fira Code Bold'),
+    url(../static/fonts/FiraCode-Bold.woff2) format('woff2');
+  font-weight: bold;
+  font-style: normal;
+  font-display: fallback;
+}
+@font-face {
+  font-family: 'Ubuntu Regular';
+  src: 
+    local('Ubuntu Regular'),
+    url(../static/fonts/Ubuntu-Regular.woff2) format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: fallback;
+}
+@font-face {
+  font-family: 'Ubuntu Medium';
+  src: 
+    local('Ubuntu Medium'),
+    url(../static/fonts/Ubuntu-Medium.woff2) format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: fallback;
+}
+@font-face {
+  font-family: 'Ubuntu Bold';
+  src: 
+    local('Ubuntu Bold'),
+    url(../static/fonts/Ubuntu-Bold.woff2) format('woff2');
+  font-weight: bold;
+  font-style: normal;
+  font-display: fallback;
+}
+

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="./favicon-192.png">
+    <title>Senpolia Web Design | Home</title>
+    <link href="./css/index.css" rel="stylesheet">
+    <link href="./css/fonts.css" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div id="logo-nav-wrapper">
+        <img src="./images/swd_logo.svg" alt="" id="main-logo">
+        <nav>
+          <ul>
+            <li><a href="./about/index.html">About</a></li>
+            <li><a href="./index.html">Home</a><span id="nav-emoji">🛰️</span></li>
+            <li><a href="./contacts/index.html">Contacts</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div id="main-container">
+        <div id="running-text-wrapper">
+          <pre id="text-container"></pre>
+          <span>▒</span>
+        </div>
+      </div>
+    </header>
+    <div id="console-container">
+      Channel tuned to:
+      <p id="console-text-container"></p>
+      <span id="console-caret">▒</span>
+    </div>
+    <main>
+      <section>
+        <div id="weather-container"></div>
+        <h1><pre>Hi, I'm <span class="orange-text">Andrew</span>
+    a <span class="orange-text">Web Developer</span></pre></h1>
+        <!-- <svg viewBox="0 0 2 10"> -->
+        <!--   <line -->
+        <!--     x1="1" -->
+        <!--     y1="1" -->
+        <!--     x2="1" -->
+        <!--     y2="9" -->
+        <!--     fill="none" -->
+        <!--     stroke="white" -->
+        <!--     stroke-width="0.5" -->
+        <!--     stroke-linecap="round" -->
+        <!--     stroke-linejoin="round" -->
+        <!--   /> -->
+        <!-- </svg> -->
+      </section>
+      <h2>Here is an overview of my skillset</h2>
+      <nav>
+        <button type="button" id="web-dev-skills-button">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" />
+          </svg>
+          <svg viewBox="0 0 2 10">
+            <line
+              x1="1"
+              y1="0"
+              x2="1"
+              y2="10"
+              fill="none"
+              stroke="#f5f5dc"
+              stroke-width="0.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Web Dev</span>
+        </button>
+        <button type="button" id="coding-skills-button">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" />
+          </svg>
+          <svg viewBox="0 0 2 10">
+            <line
+              x1="1"
+              y1="0"
+              x2="1"
+              y2="10"
+              fill="none"
+              stroke="#f5f5dc"
+              stroke-width="0.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Coding</span>
+        </button>
+        <button type="button" id="other-skills-button">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.325.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 0 1 1.37.49l1.296 2.247a1.125 1.125 0 0 1-.26 1.431l-1.003.827c-.293.241-.438.613-.43.992a7.723 7.723 0 0 1 0 .255c-.008.378.137.75.43.991l1.004.827c.424.35.534.955.26 1.43l-1.298 2.247a1.125 1.125 0 0 1-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.47 6.47 0 0 1-.22.128c-.331.183-.581.495-.644.869l-.213 1.281c-.09.543-.56.94-1.11.94h-2.594c-.55 0-1.019-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 0 1-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 0 1-1.369-.49l-1.297-2.247a1.125 1.125 0 0 1 .26-1.431l1.004-.827c.292-.24.437-.613.43-.991a6.932 6.932 0 0 1 0-.255c.007-.38-.138-.751-.43-.992l-1.004-.827a1.125 1.125 0 0 1-.26-1.43l1.297-2.247a1.125 1.125 0 0 1 1.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.086.22-.128.332-.183.582-.495.644-.869l.214-1.28Z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+          </svg>
+          <svg viewBox="0 0 2 10">
+            <line
+              x1="1"
+              y1="0"
+              x2="1"
+              y2="10"
+              fill="none"
+              stroke="#f5f5dc"
+              stroke-width="0.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Other</span>
+        </button>
+      </nav>
+      <section id="skill-table">
+        <div id="table-wrapper">
+          <div id="web-dev-skills" class="skill-tables">
+            <img id="html" src="./images/HTML5_Logo.svg" alt="" tabindex="0">
+            <dialog id="html-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>HTML</h1>
+                  <h2>The Invisible Grid</h2>
+                </div>
+                <ul>
+                  <li>Semantic and accessible markup;</li>
+                  <hr>
+                  <li>Basic SEO and structured data (JSON-LD);</li>
+                  <hr>
+                  <li>Create reusable page templates;</li>
+                  <hr>
+                  <li>Build keyboard-navigable, screen-reader-friendly layouts;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="css" src="./images/CSS3_logo_and_wordmark.svg" alt="" tabindex="0">
+            <dialog id="css-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>CSS</h1>
+                  <h2>The Art of Surface</h2>
+                </div>
+                <ul>
+                  <li>Build responsive layouts using modern units,<br>fluid typography, and media-aware techniques;</li>
+                  <hr>
+                  <li>Responsive, modern styling with Flexbox and Grid;</li>
+                  <hr>
+                  <li>Modern CSS functions, pseudo-classes, pseudo-elements;</li>
+                  <hr>
+                  <li>Develop non-trivial CSS animations and interactive effects;</li>
+                  <hr>
+                  <li>Implement anchor positioning and custom anchoring behavior;</li>
+                  <hr>
+                  <li>Design layered and complex gradient backgrounds;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="js" src="./images/js.svg" alt="" tabindex="0">
+            <dialog id="js-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>JavaScript</h1>
+                  <h2>The Living Current</h2>
+                </div>
+                <ul>
+                  <li>Build interactive UIs through direct DOM manipulation;</li>
+                  <hr>
+                  <li>Work with asynchronous flows (Promises and async/await);</li>
+                  <hr>
+                  <li>Integrate external APIs via fetch;</li>
+                  <hr>
+                  <li>Create custom, script-driven animations;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+          </div>
+          <div id="coding-skills" class="skill-tables">
+            <img id="python" src="./images/python-logo-only.svg" alt="" tabindex="0">
+            <dialog id="python-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Python</h1>
+                  <h2>The Art of Solving</h2>
+                </div>
+                <ul>
+                  <li>Learned Python early in my programming journey, gaining a strong foundation in software engineering principles and algorithmic thinking;</li>
+                  <hr>
+                  <article>
+                    While I don't use it daily now, the experience shaped the way I approach problem-solving and structured code, especially in front-end development projects.
+                  </article>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="ruby" src="./images/ruby.svg" alt="" tabindex="0">
+            <dialog id="ruby-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Ruby</h1>
+                  <h2>Beauty in Expression</h2>
+                </div>
+                <ul>
+                  <li>Explored Ruby to understand clean, expressive syntax and object-oriented programming;</li>
+                  <hr>
+                  <article>
+                    Although I haven't used it extensively in recent years, it contributed to my overall programming mindset and ability to write maintainable, readable code.
+                  </article>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="bash" src="./images/bash-logo.svg" alt="" tabindex="0">
+            <dialog id="bash-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Bash</h1>
+                  <h2>Whispering to the System</h2>
+                </div>
+                <ul>
+                  <li>Experienced in Bash scripting for system automation, configuration and small-scale application tasks;</li>
+                  <hr>
+                  <li>Developed personal scripts and Polybar modules to streamline workflow and customize the environment;</li>
+                  <hr>
+                  <li>Continuously refining Bash skills to leverage it as a versatile scripting tool, almost at the level of a general-purpose programming language;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+          </div>
+          <div id="other-skills" class="skill-tables">
+            <img id="arch" src="./images/arch-logo.svg" alt="" tabindex="0">
+            <dialog id="arch-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Arch Linux</h1>
+                  <h2>Built, Not Given</h2>
+                </div>
+                <ul>
+                  <li>Advanced, hands-on experience building Arch Linux systems from scratch, including custom systemd units, low-level networking (wired & wireless), and GNU coreutils;</li>
+                  <hr>
+                  <li>Skilled in SSH for secure remote management, following best practices for authentication, key management, and connection hardening;</li>
+                  <hr>
+                  <li>Experienced in system administration with a focus on flexibility and performance;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="debian" src="./images/debian-logo.svg" alt="" tabindex="0">
+            <dialog id="debian-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Debian Linux</h1>
+                  <h2>The Long Road</h2>
+                </div>
+                <ul>
+                  <li>Focused on learning system maintenance and package management (apt) in controlled environments, such as containers;</li>
+                  <hr>
+                  <li>Experienced in managing services, updates, and configurations to ensure stability and smooth operation;</li>
+                  <hr>
+                  <article>
+                    While my hands-on bare-metal experience is limited, my advanced Arch Ainux experience gives me the confidence to deploy Debian systems efficiently whenever needed.
+                  </article>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="neovim" src="./images/neovim-mark.svg" alt="" tabindex="0">
+            <dialog id="neovim-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>NeoVim</h1>
+                  <h2>Where Keystokes Are Filtered, Amplified, and Stabilized</h2>
+                </div>
+                <ul>
+                  <li>Use a performance-focused NeoVim setup that runs smoothly across a wide range of hardware;</li>
+                  <hr>
+                  <li>Configure the editor with a hand-picked plugin ecosystem tailored for web development workflows;</li>
+                  <hr>
+                  <li>Maintain a custom setup developed over years, balancing speed with useful editing and navigation features;</li>
+                  <hr>
+                  <li>Use NeoVim for coding, configuration editing, and fast iteration throughout the development process;</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="git" src="./images/git-logo.svg" alt="" tabindex="0">
+            <dialog id="git-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Git</h1>
+                  <h2>Branches of Thought</h2>
+                </div>
+                <ul>
+                  <li>Proficient in Git internals and repository management, including head, refs, remote repositories and repository health;</li>
+                  <hr>
+                  <li>Experienced in writing clean, conventional commit messages and maintaining organized project histories;</li>
+                  <hr>
+                  <article>
+                    While most of my experience is personal, I'm ready to apply this practices in collaborative environments.
+                  </article>
+                </ul>
+              </div>
+            </dialog>
+
+            <img id="markdown" src="./images/markdown-mark.svg" alt="" tabindex="0">
+            <dialog id="markdown-dialog" class="dialogs">
+              <div class="dialog-wrapper">
+                <button type="button" class="close-dialog">X</button>
+                <div class="dialog-headers-wrapper">
+                  <h1>Markdown</h1>
+                  <h2>Structure for Thought</h2>
+                </div>
+                <ul>
+                  <li>Experienced in writing clear, structured documentation for personal projects on GitHub</li>
+                  <hr>
+                  <li>Skilled in organizing content, formatting code and notes</li>
+                  <hr>
+                  <li>Create readable, maintainable project documentation</li>
+                  <hr>
+                </ul>
+              </div>
+            </dialog>
+          </div>
+        </div>
+      </section>
+      <strong>Interactive nodes detected. Data access partially restored...<hr>Icon activation required.</strong>
+    </main>
+    <footer>
+      <p id="copyright">Copyright (c) 2026 Senpolia Web Design. All Rights Reserved.</p>
+      <button id="acknowledgements">Acknowledgements</button>
+      <dialog class="dialogs" id="acknowledgements-dialog">
+        <div class="dialog-wrapper">
+          <button type="button" id="ack-close">X</button>
+          <div class="dialog-headers-wrapper">
+            <h1>Those Who Lit the Circuit</h1>
+            <h2>Gratitude to the minds and licenses that made this possible</h2>
+          </div>
+          <ul>
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/HTML5_Logo.svg" alt="">
+                <p>HTML</p>
+              </button>
+              <div>
+                <small>
+                  HTML5 Logo by World Wide Web Consortium (W3C);
+                  <br>
+                  License: <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/CSS3_logo_and_wordmark.svg" alt="">
+                <p>CSS</p>
+              </button>
+              <div>
+                <small>
+                  CSS logo by Rudloff, based on work by <a href="https://www.deviantart.com/daphyre/">daPhyre</a>, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported</a> license.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/js.svg" alt="">
+                <p>JavaScript</p>
+              </button>
+              <div>
+                <small>
+                  The JavaScript logo is Copyright (c) 2011 Christopher Williams — <a href="https://github.com/voodootikigod/logo.js/blob/master/LICENSE">The MIT Licence</a> (MIT).
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/python-logo-only.svg" alt="">
+                <p>Python</p>
+              </button>
+              <div>
+                <small>
+                  "Python" and the Python logos are trademarks or registered trademarks of the Python Software Foundation.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/ruby.svg" alt="">
+                <p>Ruby</p>
+              </button>
+              <div>
+                <small>
+                  The Ruby logo is Copyright © 2006, Yukihiro Matsumoto;
+                  <br>
+                  It is licensed under the terms of the <a href="https://creativecommons.org/licenses/by-sa/2.5/">Creative Commons Attribution-ShareAlike 2.5 License</a> agreement.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/bash-logo.svg" alt="">
+                <p>Bash</p>
+              </button>
+              <div>
+                <small>
+                  Logo License: <a href="http://artlibre.org/licence/lal/en/">Free Art License</a>;
+                  <br>
+                  Copyright 2016 <a href="https://www.fsf.org/">Free Software Foundation</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/arch-logo.svg" alt="">
+                <p>Arch Linux</p>
+              </button>
+              <div>
+                <small>
+                  Arch Linux and the Arch Linux logos are trademarks of the Arch Linux Project.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/debian-logo.svg" alt="">
+                <p>Debian Linux</p>
+              </button>
+              <div>
+                <small>
+                  The Debian Open Use Logo(s) are Copyright (c) 1999 <a href="https://www.spi-inc.org/">Software in the Public Interest, Inc.</a>, and are released under the terms of the <a href="https://www.gnu.org/copyleft/lgpl.html">GNU Lesser General Public License</a>, version 3 or any later version, or, at your option, of the <a href="https://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/neovim-mark.svg" alt="">
+                <p>NeoVim</p>
+              </button>
+              <div>
+                <small>
+                  Neovim logo by <a href="http://x.com/jasonlong">Jason Long</a>, <a href="http://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/git-logo.svg" alt="">
+                <p>Git</p>
+              </button>
+              <div>
+                <small>
+                  Git Logo by <a href="https://bsky.app/profile/jasonlong.me">Jason Long</a>;
+                  <br>
+                  License: <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="./images/markdown-mark.svg" alt="">
+                <p>Markdown</p>
+              </button>
+              <div>
+                <small>
+                  To the extent possible under law, Dustin Curtis has waived all copyright and related or neighboring rights to Markdown Mark.
+                  <br>
+                  The Markdown Mark has been dedicated to the public domain.
+                  <br>
+                  It is protected by the <a href="https://creativecommons.org/public-domain/cc0/">Creative Commons CC0 Universal Public Domain Dedication</a> license.
+                </small>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </dialog>
+      <!-- <nav id="languages"> -->
+      <!--   <ul> -->
+      <!--     <li><a href="./index.html">EN</a></li> -->
+      <!--     <li><a href="./ru/index.html">RU</a></li> -->
+      <!--     <li><a href="./ua/index.html">UA</a></li> -->
+      <!--   </ul> -->
+      <!-- </nav> -->
+    </footer>
+    <script type="module" src="./static/scripts/main.js"></script>
+  </body>
+</html>

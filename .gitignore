@@ -1,0 +1,8 @@
+# Local Netlify folder
+.netlify
+netlify.toml
+package.json
+package-lock.json
+deno.lock
+.env
+node_modules

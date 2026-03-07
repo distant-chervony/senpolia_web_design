@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="../favicon-192.png">
+    <title>Senpolia Web Design | Contacts</title>
+    <link href="../css/contacts.css" rel="stylesheet">
+    <link href="../css/fonts.css" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <div id="logo-nav-wrapper">
+        <img src="../images/swd_logo.svg" alt="" id="main-logo">
+        <nav>
+          <ul>
+            <li><a href="../about/index.html">About</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../contacts/index.html">Contacts</a><span id="nav-emoji">🛰️</span></li>
+          </ul>
+        </nav>
+      </div>
+      <div id="main-container">
+        <div id="running-text-wrapper">
+          <pre id="text-container"></pre>
+          <span>▒</span>
+        </div>
+      </div>
+    </header>
+    <div id="console-container">
+      Channel tuned to:
+      <p id="console-text-container"></p>
+      <span id="console-caret">▒</span>
+    </div>
+    <header id='subheader'>
+      <div id="weather-container"></div>
+      <h1><span class="header-highlight">Open</span> Channel</h1>
+      <h2>Messages travel quietly. <span class="header-highlight">I'm listening</span>.</h2>
+    </header>
+    <main>
+      <form id="contact-form">
+        <fieldset>
+          <legend>If you're out there, send a signal</legend>
+          <input type="text" name="name" id="name" placeholder="Who is transmitting?" required autocomplete="name">
+          <label for="name">Identifier</label>
+          <input type="email" name="email" id="email" placeholder="Where can I reply?" required autocomplete="email">
+          <label for="email">Return Channel</label>
+          <!-- <input type="text" name="message" id="message" placeholder="What should I receive?"> -->
+          <textarea
+            rows="5"
+            cols="30"
+            id="message"
+            name="message"
+            wrap="hard"
+            placeholder="What should I receive?
+(20 characters min.)"
+            required
+            autocomplete="off"
+            ></textarea>
+          <label for="name">Transmission</label>
+        </fieldset>
+      </form>
+      <button type="submit" form="contact-form">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941" />
+        </svg>
+        <svg viewBox="0 0 2 10">
+          <line
+            x1="1"
+            y1="0"
+            x2="1"
+            y2="10"
+            fill="none"
+            stroke="#f5f5dc"
+            stroke-width="0.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <span>Transmit</span>
+      </button>
+    </main>
+    <footer>
+      <p id="copyright">Copyright (c) 2026 Senpolia Web Design. All Rights Reserved.</p>
+      <button id="acknowledgements">Acknowledgements</button>
+      <dialog class="dialogs">
+        <div class="dialog-wrapper">
+          <h1>Acknowledgements</h1>
+        </div>
+      </dialog>
+      <!-- <nav id="languages"> -->
+      <!--   <ul> -->
+      <!--     <li><a href="./index.html">EN</a></li> -->
+      <!--     <li><a href="./ru/index.html">RU</a></li> -->
+      <!--     <li><a href="./ua/index.html">UA</a></li> -->
+      <!--   </ul> -->
+      <!-- </nav> -->
+    </footer>
+    <script type="module" src="../static/scripts/contacts.js"></script>
+  </body>
+</html>
