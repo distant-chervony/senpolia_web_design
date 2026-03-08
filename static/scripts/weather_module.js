@@ -1,38 +1,39 @@
 const main = document.querySelector('#weather-container');
 
+let completeResponse;
+if (localStorage.getItem('completeResponse')) {completeResponse = JSON.parse(localStorage.getItem('completeResponse'))};
+
+const halfAnHour = 30 * 60 * 1000;
+
 ;(async function getLocation() {
   try {
-    const ipapiCall = await fetch('https://ipapi.co/json');
-    const ipapiJson = await ipapiCall.json()
+    if (!completeResponse || Date.now() - completeResponse.timestamp >= halfAnHour) {
+      const ipapiCall = await fetch('https://ipapi.co/json');
+      const ipapiJson = await ipapiCall.json();
 
-    const {latitude, longitude, country: geoData} = ipapiJson;
+      const {latitude, longitude, country} = ipapiJson;
 
-    const fetchWeatherModule = await fetch(`/.netlify/functions/weather_module?lat=${latitude}&lon=${longitude}&geo=${geoData}`);
-    if (!fetchWeatherModule.ok) {throw new Error('Weather serverless API failed!')};
-    const fetchWeatherModuleResult = await fetchWeatherModule.json();
+      const fetchWeatherModule = await fetch(`/.netlify/functions/weather_module?lat=${latitude}&lon=${longitude}&geo=${country}`);
+      if (!fetchWeatherModule.ok) {throw new Error('Weather serverless API failed!')};
+      const fetchWeatherModuleResult = await fetchWeatherModule.json();
 
-    console.log(fetchWeatherModuleResult);
+      // const mainWeatherDescr = weatherData.weather[0].main;
+      // const weatherDescr = weatherData.weather[0].description;
 
-    const {weather: weatherData} = fetchWeatherModuleResult;
-    console.log(weatherData.weather);
+      completeResponse = {
+        localStorageWeather: fetchWeatherModuleResult,
+        localStorageGeo: country,
+        timestamp: Date.now()
+      };
 
-    // const mainWeatherDescr = weatherData.weather[0].main;
-    // const weatherDescr = weatherData.weather[0].description;
-
+      localStorage.setItem('completeResponse', JSON.stringify(completeResponse));
+    }
+    const {localStorageWeather: {weather: weatherData}, localStorageGeo: geoData} = completeResponse;
     const {weather: [{main: mainWeatherDescr, description: weatherDescr, icon: iconName}]} = weatherData;
 
-    let temps;
-    (() => {
-      switch (geoData) {
-        case "US":
-          temps = `${weatherData.main.temp} °F`;
-          break;
-
-        default:
-          temps = `${weatherData.main.temp} °C`;
-          break;
-      }
-    })();
+    const temps = geoData === "US"
+      ? `${weatherData.main.temp} °F`
+      : `${weatherData.main.temp} °C`;
 
     // const iconName = weatherData.weather[0].icon;
     const iconUrl = `https://openweathermap.org/img/wn/${iconName}@2x.png`;
@@ -62,31 +63,26 @@ const main = document.querySelector('#weather-container');
     weatherHeader.style.display = 'block';
     main.insertAdjacentElement('afterbegin', weatherHeader);
   } catch (err) {
-    switch (err.code) {
-      case 1:
-        const permDenied = document.createElement('p');
-        const permDenied2 = document.createElement('p');
+      const requestFailed = document.createElement('p');
+      const requestFailed2 = document.createElement('p');
 
-        permDenied.textContent = 'Telemetry request denied. Scan aborted.';
-        permDenied2.textContent = 'External conditions lost...';
+      requestFailed.textContent = 'Telemetry request failed. Scan aborted.';
+      requestFailed2.textContent = 'External conditions lost...';
 
-        permDenied.style.display = 'block';
-        permDenied2.style.display = 'block';
+      requestFailed.style.display = 'block';
+      requestFailed2.style.display = 'block';
 
-        permDenied.style.opacity = '0.4';
-        permDenied2.style.opacity = '0.4';
+      requestFailed.style.opacity = '0.4';
+      requestFailed2.style.opacity = '0.4';
 
-        permDenied2.style.marginBottom = 'clamp(7px, 1.7vw, 19px)';
-        permDenied2.style.marginRight = 'auto';
-        permDenied2.style.marginLeft = 'auto';
+      requestFailed2.style.marginBottom = 'clamp(7px, 1.7vw, 19px)';
+      requestFailed2.style.marginRight = 'auto';
+      requestFailed2.style.marginLeft = 'auto';
 
-        main.insertAdjacentElement('afterbegin', permDenied2);
-        main.insertAdjacentElement('afterbegin', permDenied);
-        break;
-      default:
-        console.error(err.message);
-        console.error(err.code);
-        break;
-    }
+      main.insertAdjacentElement('afterbegin', requestFailed2);
+      main.insertAdjacentElement('afterbegin', requestFailed);
+
+      console.error(err.message);
+      console.error(err.code);
   }
 })()
