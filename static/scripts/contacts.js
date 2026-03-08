@@ -1,6 +1,6 @@
-import '../static/scripts/page_navigation_transition.js';
-import '../static/scripts/handle_form_submit.js';
-import '../static/scripts/weather_module.js';
+import './page_navigation_transition.js';
+import './handle_form_submit.js';
+import './weather_module.js';
 
 let controller;
 const navButtons = document.querySelectorAll("header nav ul li a");
