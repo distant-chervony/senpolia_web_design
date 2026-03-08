@@ -1,5 +1,4 @@
 export default async function getLocation(event) {
-  // const lokIq = process.env.LOKATIONIQ_KEY;
   const weatherKey = process.env.WEATHER_KEY;
 
   const requestURL = new URL(event.url);
@@ -18,16 +17,6 @@ export default async function getLocation(event) {
   }
 
   try {
-    // const url = new URL('https://us1.locationiq.com/v1/reverse');
-    //   url.searchParams.set('key', lokIq);
-    //   url.searchParams.set('lat', lat);
-    //   url.searchParams.set('lon', lon);
-    //   url.searchParams.set('format', 'json');
-    // console.log(url);
-    // const revGeo = await fetch(url);
-    // if (!revGeo.ok) {throw new Error('Reverse geocoding failed!')};
-    // const revGeoJson = await revGeo.json();
-
     const weatherUrl = new URL('https://api.openweathermap.org/data/2.5/weather')
       weatherUrl.searchParams.set('lat', lat);
       weatherUrl.searchParams.set('lon', lon);
@@ -49,12 +38,11 @@ export default async function getLocation(event) {
     if (!getWeatherData.ok) {throw new Error('Weather API failed!')};
     const getWeatherDataJson = await getWeatherData.json()
     
-    const resultData = {
-      // geocode: revGeoJson,
-      weather: getWeatherDataJson
-    }
     return new Response(
-      JSON.stringify(resultData),
+      JSON.stringify({
+        ...getWeatherDataJson.weather[0],
+        ...getWeatherDataJson.main
+      }),
       {
         statusCode: 200,
         headers: {'Content-Type': 'application/json'}

@@ -9,6 +9,7 @@ const halfAnHour = 30 * 60 * 1000;
   try {
     if (!completeResponse || Date.now() - completeResponse.timestamp >= halfAnHour) {
       const ipapiCall = await fetch('https://ipapi.co/json');
+      if (!ipapiCall.ok) {throw new Error('IP-based geolocation API failed!')};
       const ipapiJson = await ipapiCall.json();
 
       const {latitude, longitude, country} = ipapiJson;
@@ -17,33 +18,36 @@ const halfAnHour = 30 * 60 * 1000;
       if (!fetchWeatherModule.ok) {throw new Error('Weather serverless API failed!')};
       const fetchWeatherModuleResult = await fetchWeatherModule.json();
 
-      // const mainWeatherDescr = weatherData.weather[0].main;
-      // const weatherDescr = weatherData.weather[0].description;
-
       completeResponse = {
-        localStorageWeather: fetchWeatherModuleResult,
-        localStorageGeo: country,
+        fetchWeatherModuleResult,
+        country,
         timestamp: Date.now()
       };
 
       localStorage.setItem('completeResponse', JSON.stringify(completeResponse));
     }
-    const {localStorageWeather: {weather: weatherData}, localStorageGeo: geoData} = completeResponse;
-    const {weather: [{main: mainWeatherDescr, description: weatherDescr, icon: iconName}]} = weatherData;
+    const {
+      fetchWeatherModuleResult: {
+        temp,
+        main: mainWeather,
+        description: weatherDescr,
+        icon
+      },
+      country
+    } = completeResponse;
 
-    const temps = geoData === "US"
-      ? `${weatherData.main.temp} °F`
-      : `${weatherData.main.temp} °C`;
+    const temps = country === "US"
+      ? `${temp} °F`
+      : `${temp} °C`;
 
-    // const iconName = weatherData.weather[0].icon;
-    const iconUrl = `https://openweathermap.org/img/wn/${iconName}@2x.png`;
+    const iconUrl = `https://openweathermap.org/img/wn/${icon}@2x.png`;
 
     const descrContainer = document.createElement('div');
     main.insertAdjacentElement('afterbegin', descrContainer);
 
-    const mainWeatherDescrContainer = document.createElement('p');
-    mainWeatherDescrContainer.textContent = mainWeatherDescr;
-    descrContainer.insertAdjacentElement('afterbegin', mainWeatherDescrContainer);
+    const mainWeatherContainer = document.createElement('p');
+    mainWeatherContainer.textContent = mainWeather;
+    descrContainer.insertAdjacentElement('afterbegin', mainWeatherContainer);
 
     const weatherDescrContainer = document.createElement('p');
     weatherDescrContainer.textContent = weatherDescr;
