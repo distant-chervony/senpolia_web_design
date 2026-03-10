@@ -157,11 +157,6 @@ footer {
   }
 }
 
-/* footer #languages ul { */
-/*   display: flex; */
-/*   gap: 15px; */
-/* } */
-
 #copyright {
   color: gray;
 }
@@ -266,6 +261,7 @@ main {
 #subheader {margin-bottom: 1vw;}
 
 form {
+  min-height: 450px;
   height: 50vh;
   width: clamp(280px, 70vw, 600px);
   align-content: center;
@@ -315,6 +311,7 @@ input {
   border-radius: 40px;
 
   background: var(--skill-table);
+  color: beige;
 
   box-shadow:
     1px 1px 10px var(--green-hue) inset,
@@ -354,12 +351,13 @@ textarea {
   filter: drop-shadow(clamp(12px, 1.5vw, 15px) clamp(12px, 1.5vw, 15px) 6px black);
 
   background: var(--skill-table);
+  color: beige;
 
   padding: 5%;
 
   text-align: center;
   align-content: center;
-  text-wrap-mode: nowrap;
+  text-wrap-mode: wrap;
 
   resize: none;
 }
@@ -368,7 +366,7 @@ textarea:focus-visible {
 }
 
 input::placeholder,
-textarea::placeholder {font-style: italic;}
+textarea::placeholder {font-style: italic; text-wrap-mode: nowrap;}
 textarea::placeholder {
   position: absolute;
   left: 50%;

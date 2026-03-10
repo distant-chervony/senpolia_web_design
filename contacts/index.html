@@ -38,14 +38,13 @@
       <h2>Messages travel quietly. <span class="header-highlight">I'm listening</span>.</h2>
     </header>
     <main>
-      <form id="contact-form">
+      <form name="contact-form" id="contact-form" netlify method="POST">
         <fieldset>
           <legend>If you're out there, send a signal</legend>
           <input type="text" name="name" id="name" placeholder="Who is transmitting?" required autocomplete="name">
           <label for="name">Identifier</label>
           <input type="email" name="email" id="email" placeholder="Where can I reply?" required autocomplete="email">
           <label for="email">Return Channel</label>
-          <!-- <input type="text" name="message" id="message" placeholder="What should I receive?"> -->
           <textarea
             rows="5"
             cols="30"
@@ -88,13 +87,6 @@
           <h1>Acknowledgements</h1>
         </div>
       </dialog>
-      <!-- <nav id="languages"> -->
-      <!--   <ul> -->
-      <!--     <li><a href="./index.html">EN</a></li> -->
-      <!--     <li><a href="./ru/index.html">RU</a></li> -->
-      <!--     <li><a href="./ua/index.html">UA</a></li> -->
-      <!--   </ul> -->
-      <!-- </nav> -->
     </footer>
     <script type="module" src="../static/scripts/contacts.js"></script>
   </body>

@@ -33,7 +33,7 @@ window.addEventListener('load', (event) => {
   })()
 })
 
-// Here is the 'console' with buttons names
+// Here is the 'console' with button names
 async function typeInConsole(event) {
   if (controller) controller.abort();
   controller = new AbortController();

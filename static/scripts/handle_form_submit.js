@@ -25,9 +25,10 @@ const form = document.querySelector('form');
 form.addEventListener('submit', ev => {
   ev.preventDefault();
 
-  const formMessage = document.createElement('p');
+  const formMessage = document.createElement('pre');
   formMessage.style.fontSize = 'clamp(17px, 3.1vw, 20px)';
   formMessage.style.textShadow = '0.15em 0.15em darkred, 0.17em 0.17em darkred, 0.18em 0.18em darkblue, 0.2em 0.2em darkblue, 0.21em 0.21em darkgreen, 0.23em 0.23em darkgreen';
+  formMessage.style.textAlign = 'center';
   formMessage.setAttribute('id', 'form-message');
 
   if (isValid(validate())) {
@@ -37,10 +38,12 @@ form.addEventListener('submit', ev => {
       headers: {'Content-Type': 'application/x-www-form-urlencoded'},
       body: new URLSearchParams(formData).toString()
     })
-    .then(() => formMessage.textContent = 'Transmission successful. Signal received and decoded')
-    .catch(() => formMessage.textContent = 'Server anomaly detected. Signal lost beyond the relay');
+    .then(() => formMessage.textContent = 'Transmission successful.\nSignal received and decoded')
+    .catch(() => formMessage.textContent = 'Server anomaly detected.\nSignal lost beyond the relay')
+    .finally(() => form.reset());
   } else {
-    formMessage.textContent = 'Signal malformed. Input fields contain invalid data';
+    formMessage.textContent = 'Signal malformed.\nInput fields contain invalid data';
+    form.reset();
   }
 
   if (document.querySelector('#form-message')) document.querySelector('#form-message').remove();
