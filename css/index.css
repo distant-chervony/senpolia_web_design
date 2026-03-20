@@ -225,10 +225,10 @@ main {
 
   font-family: 'Fira Code Bold';
   font-size: clamp(10px, 3vw, 13.3px);
+  text-align: center;
 }
 #weather-container > * {vertical-align: middle; display: inline-block;}
 #weather-container img {height: clamp(65px, 6vw, 80px);}
-#weather-container p {text-align: center; color: inherit;}
 #weather-container div p:nth-child(2) {font-style: italic;}
 
 main h1 pre {
