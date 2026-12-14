@@ -5,6 +5,7 @@ import './page_navigation_transition.js';
 import './invoke_acknowledgements.js';
 import './license_dropdown.js';
 import './weather_module.js';
+import './copyright.js';
 
 let controller;
 const navButtons = document.querySelectorAll("header nav ul li a");
