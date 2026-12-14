@@ -236,7 +236,7 @@ main h1 pre {
   font-size: clamp(31px, 10vw, 80px);
 }
 
-.orange-text {
+.cyan-text {
   color: transparent;
   background: linear-gradient(45deg, var(--turquoise), var(--aquamarine));
   background-attachment: fixed;
