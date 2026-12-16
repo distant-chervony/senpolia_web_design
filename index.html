@@ -353,10 +353,10 @@
             <dialog id="html-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>HTML</h1>
                   <h2>The Invisible Grid</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Semantic and accessible markup;</li>
@@ -375,10 +375,10 @@
             <dialog id="css-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>CSS</h1>
                   <h2>The Art of Surface</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Build responsive layouts using modern units,<br>fluid typography, and media-aware techniques;</li>
@@ -401,10 +401,10 @@
             <dialog id="js-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>JavaScript</h1>
                   <h2>The Living Current</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Build interactive UIs through direct DOM manipulation;</li>
@@ -424,10 +424,10 @@
             <dialog id="python-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Python</h1>
                   <h2>The Art of Solving</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Learned Python early in my programming journey, gaining a strong foundation in software engineering principles and algorithmic thinking;</li>
@@ -443,10 +443,10 @@
             <dialog id="ruby-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Ruby</h1>
                   <h2>Beauty in Expression</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Explored Ruby to understand clean, expressive syntax and object-oriented programming;</li>
@@ -462,10 +462,10 @@
             <dialog id="bash-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Bash</h1>
                   <h2>Whispering to the System</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Experienced in Bash scripting for system automation, configuration and small-scale application tasks;</li>
@@ -483,10 +483,10 @@
             <dialog id="arch-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Arch Linux</h1>
                   <h2>Built, Not Given</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Advanced, hands-on experience building Arch Linux systems from scratch, including custom systemd units, low-level networking (wired & wireless), and GNU coreutils;</li>
@@ -503,10 +503,10 @@
             <dialog id="debian-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Debian Linux</h1>
                   <h2>The Long Road</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Focused on learning system maintenance and package management (apt) in controlled environments, such as containers;</li>
@@ -524,10 +524,10 @@
             <dialog id="neovim-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>NeoVim</h1>
                   <h2>Where Keystokes Are Filtered, Amplified, and Stabilized</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Use a performance-focused NeoVim setup that runs smoothly across a wide range of hardware;</li>
@@ -546,10 +546,10 @@
             <dialog id="git-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Git</h1>
                   <h2>Branches of Thought</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Proficient in Git internals and repository management, including head, refs, remote repositories and repository health;</li>
@@ -567,10 +567,10 @@
             <dialog id="markdown-dialog" class="dialogs">
               <div class="dialog-wrapper">
                 <button type="button" class="close-dialog">X</button>
-                <div class="dialog-headers-wrapper">
+                <header>
                   <h1>Markdown</h1>
                   <h2>Structure for Thought</h2>
-                </div>
+                </header>
                 <ul>
                   <hr>
                   <li>Experienced in writing clear, structured documentation for personal projects on GitHub</li>
@@ -589,14 +589,14 @@
     </main>
     <footer>
       <p id="copyright"></p>
-      <button id="acknowledgements">Acknowledgements</button>
+      <button id="acknowledgements" command="show-modal" commandfor="acknowledgements-dialog">Acknowledgements</button>
       <dialog class="dialogs" id="acknowledgements-dialog">
         <div class="dialog-wrapper">
-          <button type="button" id="ack-close">X</button>
-          <div class="dialog-headers-wrapper">
+          <button type="button" id="ack-close" command="close" commandfor="acknowledgements-dialog">X</button>
+          <header>
             <h1>Those Who Lit the Circuit</h1>
             <h2>Gratitude to the minds and licenses that made this possible</h2>
-          </div>
+          </header>
           <ul>
             <li>
               <button type="button" class="acknowledgements-buttons">

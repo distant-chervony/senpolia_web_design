@@ -122,10 +122,159 @@
     </main>
     <footer>
       <p id="copyright"></p>
-      <button id="acknowledgements">Acknowledgements</button>
-      <dialog class="dialogs">
+      <button id="acknowledgements" command="show-modal" commandfor="acknowledgements-dialog">Acknowledgements</button>
+      <dialog class="dialogs" id="acknowledgements-dialog">
         <div class="dialog-wrapper">
-          <h1>Acknowledgements</h1>
+          <button type="button" command="close" commandfor="acknowledgements-dialog">X</button>
+          <header>
+            <h1>Those Who Lit the Circuit</h1>
+            <h2>Gratitude to the minds and licenses that made this possible</h2>
+          </header>
+          <ul>
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/HTML5_Logo.svg" alt="">
+                <p>HTML</p>
+              </button>
+              <div>
+                <small>
+                  HTML5 Logo by World Wide Web Consortium (W3C);
+                  <br>
+                  License: <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/CSS3_logo_and_wordmark.svg" alt="">
+                <p>CSS</p>
+              </button>
+              <div>
+                <small>
+                  CSS logo by Rudloff, based on work by <a href="https://www.deviantart.com/daphyre/">daPhyre</a>, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported</a> license.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/js.svg" alt="">
+                <p>JavaScript</p>
+              </button>
+              <div>
+                <small>
+                  The JavaScript logo is Copyright (c) 2011 Christopher Williams — <a href="https://github.com/voodootikigod/logo.js/blob/master/LICENSE">The MIT Licence</a> (MIT).
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/python-logo-only.svg" alt="">
+                <p>Python</p>
+              </button>
+              <div>
+                <small>
+                  "Python" and the Python logos are trademarks or registered trademarks of the Python Software Foundation.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/ruby.svg" alt="">
+                <p>Ruby</p>
+              </button>
+              <div>
+                <small>
+                  The Ruby logo is Copyright © 2006, Yukihiro Matsumoto;
+                  <br>
+                  It is licensed under the terms of the <a href="https://creativecommons.org/licenses/by-sa/2.5/">Creative Commons Attribution-ShareAlike 2.5 License</a> agreement.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/bash-logo.svg" alt="">
+                <p>Bash</p>
+              </button>
+              <div>
+                <small>
+                  Logo License: <a href="http://artlibre.org/licence/lal/en/">Free Art License</a>;
+                  <br>
+                  Copyright 2016 <a href="https://www.fsf.org/">Free Software Foundation</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/arch-logo.svg" alt="">
+                <p>Arch Linux</p>
+              </button>
+              <div>
+                <small>
+                  Arch Linux and the Arch Linux logos are trademarks of the Arch Linux Project.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/debian-logo.svg" alt="">
+                <p>Debian Linux</p>
+              </button>
+              <div>
+                <small>
+                  The Debian Open Use Logo(s) are Copyright (c) 1999 <a href="https://www.spi-inc.org/">Software in the Public Interest, Inc.</a>, and are released under the terms of the <a href="https://www.gnu.org/copyleft/lgpl.html">GNU Lesser General Public License</a>, version 3 or any later version, or, at your option, of the <a href="https://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/neovim-mark.svg" alt="">
+                <p>NeoVim</p>
+              </button>
+              <div>
+                <small>
+                  Neovim logo by <a href="http://x.com/jasonlong">Jason Long</a>, <a href="http://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/git-logo.svg" alt="">
+                <p>Git</p>
+              </button>
+              <div>
+                <small>
+                  Git Logo by <a href="https://bsky.app/profile/jasonlong.me">Jason Long</a>;
+                  <br>
+                  License: <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported License</a>.
+                </small>
+              </div>
+            </li>
+
+            <li>
+              <button type="button" class="acknowledgements-buttons">
+                <img src="../images/markdown-mark.svg" alt="">
+                <p>Markdown</p>
+              </button>
+              <div>
+                <small>
+                  To the extent possible under law, Dustin Curtis has waived all copyright and related or neighboring rights to Markdown Mark.
+                  <br>
+                  The Markdown Mark has been dedicated to the public domain.
+                  <br>
+                  It is protected by the <a href="https://creativecommons.org/public-domain/cc0/">Creative Commons CC0 Universal Public Domain Dedication</a> license.
+                </small>
+              </div>
+            </li>
+          </ul>
         </div>
       </dialog>
     </footer>

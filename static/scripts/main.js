@@ -1,8 +1,7 @@
 import './skill_table_navigation.js';
-import './tiles_dialogues.js';
+import './tiles_dialogs.js';
 import './tiles_rotation.js';
 import './page_navigation_transition.js';
-import './invoke_acknowledgements.js';
 import './license_dropdown.js';
 import './weather_module.js';
 import './copyright.js';

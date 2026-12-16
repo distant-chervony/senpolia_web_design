@@ -55,26 +55,26 @@ ul {
   margin-left: 1vw;
 }
 
-header {
+body > header {
   display: grid;
   grid: auto / 1fr 0.89fr 1fr;
 }
 
 @media screen and (max-width: 1365px) {
-  header {grid: auto / min-content 0.3fr 1fr;}
+  body > header {grid: auto / min-content 0.3fr 1fr;}
 }
 @media screen and (max-width: 1100px) {
-  header {grid: auto / min-content 0.2fr 1fr;}
+  body > header {grid: auto / min-content 0.2fr 1fr;}
 }
 @media screen and (max-width: 1050px) {
-  header {grid: auto / 1fr 1fr;}
+  body > header {grid: auto / 1fr 1fr;}
   #main-container {grid-column: 2; margin-left: 1vw;}
 }
 
 /* This one rule is for the purpose */
 /* of removing the element on mobile devices */
 @media screen and (max-width: 950px) {
-  header {justify-content: center; grid: auto / auto;}
+  body > header {justify-content: center; grid: auto / auto;}
 }
 
 /* End of this media queries section */
@@ -401,7 +401,7 @@ dialog:focus-visible {outline: none;}
   font-size: clamp(18px, 4.3vw, 25px);
 }
 
-.dialog-headers-wrapper {
+section#skill-table dialog header {
   line-height: 5vh;
 }
 .dialogs {
@@ -463,6 +463,15 @@ dialog:focus-visible {outline: none;}
   display: block;
   background: radial-gradient(circle, transparent, darkslategray, transparent);
   color: inherit;
+  border-style: solid;
+
+  /* darker dimgray */
+  border-color: #4d5d53;
+
+  /* pine teal */
+  /* border-color: #1b4d3e; */
+
+  /* border-color: #194638; */
 
   font-family: 'Ubuntu Medium';
 
@@ -506,9 +515,8 @@ dialog:focus-visible {outline: none;}
   width: 100%;
 }
 
-#acknowledgements-dialog div.dialog-headers-wrapper {
+dialog#acknowledgements-dialog header {
   font-size: clamp(11px, 2.5vw, 18px);
-  line-height: normal;
 
   padding-right: 2%;
   padding-left: 2%;
