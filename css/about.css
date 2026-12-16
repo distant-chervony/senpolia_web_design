@@ -435,7 +435,7 @@ article section:nth-child(even) {
 }
 
 article section hr {
-  border: 3px solid darkcyan;
+  border: 3px solid #114747;
   margin-top: 10px;
   margin-bottom: 10px;
   clip-path: polygon(110% 0%, 50% 50%, -10% 0%);
