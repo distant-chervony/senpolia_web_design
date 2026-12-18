@@ -2,12 +2,12 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="151.26276"
+   width="192"
    height="192"
-   viewBox="0 0 40.021603 50.799999"
+   viewBox="0 0 50.799985 50.799999"
    version="1.1"
    id="svg1"
-   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="favicon.svg"
    inkscape:export-filename="favicon-192.png"
    inkscape:export-xdpi="28.402794"
@@ -27,13 +27,13 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
-     inkscape:zoom="3.081807"
-     inkscape:cx="122.00634"
-     inkscape:cy="97.50773"
-     inkscape:window-width="1908"
-     inkscape:window-height="1036"
-     inkscape:window-x="4"
-     inkscape:window-y="36"
+     inkscape:zoom="1.0895833"
+     inkscape:cx="50.478012"
+     inkscape:cy="85.812621"
+     inkscape:window-width="2560"
+     inkscape:window-height="1440"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="layer1"
      showguides="true"
@@ -204,6 +204,15 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(-133.14733,-38.011479)">
+    <rect
+       style="fill:#283435;stroke:none;stroke-width:0.264583"
+       id="rect1"
+       width="50.799992"
+       height="50.799992"
+       x="133.14732"
+       y="38.011478"
+       rx="7.9374986"
+       ry="7.9374986" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:54.6806px;font-family:Consolas;-inkscape-font-specification:Consolas;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffffff;stroke:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:60;stroke-dasharray:none"
@@ -217,7 +226,7 @@
          y="264.23166" /></text>
     <g
        id="g7"
-       transform="matrix(0.29586242,0,0,0.29586242,93.754047,26.765314)">
+       transform="matrix(0.23977181,0,0,0.23977181,110.40527,33.712816)">
       <path
          style="font-stretch:condensed;font-size:54.6806px;font-family:Impact;-inkscape-font-specification:'Impact Condensed';fill:none;stroke:#b3b3b3;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:60;stroke-dasharray:none"
          d="m 133.64731,67.373639 v -6.407883 q 2.91024,-0.0267 4.37872,-1.708768 1.46847,-1.708769 1.46847,-7.636061 0,-4.512217 0.32039,-6.674878 0.3471,-2.189359 1.62867,-3.657833 1.28158,-1.468473 3.31074,-2.109261 2.02917,-0.667488 5.7404,-0.667488 h 1.41507 v 6.381183 q -3.87143,0 -4.64571,0.800986 -0.74759,0.800985 -0.80099,3.123843 -0.1602,6.407882 -0.42719,8.330247 -0.2403,1.922365 -1.17478,3.684533 -0.90778,1.735468 -3.41754,3.337439 2.37626,1.441773 3.44424,3.444237 1.09468,2.002463 1.28158,5.767094 l 0.40049,7.769558 q 0.24029,1.121379 1.14808,1.682069 0.90778,0.587389 4.16512,0.587389 v 6.407883 h -1.38837 q -4.27192,0 -6.59478,-0.987882 -2.32286,-0.961182 -3.36414,-3.177242 -1.04128,-2.216059 -1.04128,-7.155469 0,-5.4467 -0.37379,-6.968572 -0.3738,-1.521872 -1.44178,-2.776749 -1.06798,-1.281577 -4.03162,-1.388375 z"
@@ -268,5 +277,15 @@
          id="path46"
          sodipodi:nodetypes="ccccsccccssscccccc" />
     </g>
+    <path
+       style="fill:none;stroke:#dc322f;stroke-width:0.264583;stroke-linecap:round;stroke-opacity:1"
+       d="m 137.96273,71.296053 v 12.700002 l 12.7,0.08585"
+       id="path11"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#dc322f;stroke-width:0.264583;stroke-linecap:round;stroke-opacity:1"
+       d="M 179.1319,55.52689 V 42.826888 l -12.7,-0.08585"
+       id="path14"
+       sodipodi:nodetypes="ccc" />
   </g>
 </svg>
